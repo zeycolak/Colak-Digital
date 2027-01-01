@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://colak.studio/sitemap.xml
